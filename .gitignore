@@ -1,0 +1,28 @@
+# Secrets : tous les fichiers .env, sauf l'exemple sans vraies valeurs
+.env
+.env.*
+!.env.example
+
+# Base de données SQLite (et ses fichiers temporaires)
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Images envoyées depuis le back office
+/media/
+
+# Dépendances et fichiers générés
+node_modules/
+.next/
+/out/
+/build/
+next-env.d.ts
+*.tsbuildinfo
+
+# Journaux et fichiers système
+*.log
+.DS_Store
+Thumbs.db
