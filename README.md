@@ -2,6 +2,51 @@
 
 Mini-site d'actualités d'un fabricant **fictif** de dispositifs médicaux, réalisé avec Payload CMS 3, Next.js 16 et SQLite pour apprendre le back office et le back-end.
 
+## Captures d'écran
+
+Cliquez sur une image pour l'ouvrir en grand.
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="captures/01-admin-premier-compte.png"><img src="captures/01-admin-premier-compte.png" width="400" alt="Back office : formulaire vide de création du premier utilisateur"></a>
+      <br>
+      Back office : le premier compte créé devient admin
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="captures/02-admin-texte-alternatif-obligatoire.png"><img src="captures/02-admin-texte-alternatif-obligatoire.png" width="400" alt="Back office : l'envoi d'une image sans texte alternatif affiche « Ce champ est requis »"></a>
+      <br>
+      Back office : le texte alternatif d'une image est obligatoire
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="captures/03-admin-article-editeur-brouillon.png"><img src="captures/03-admin-article-editeur-brouillon.png" width="400" alt="Back office : formulaire d'article d'un éditeur, avec le seul bouton « Enregistrer le brouillon »"></a>
+      <br>
+      Back office : un éditeur enregistre un brouillon, sans pouvoir publier
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="captures/04-site-liste-actualites.png"><img src="captures/04-site-liste-actualites.png" width="400" alt="Site public : page Actualités avec la carte d'un article publié"></a>
+      <br>
+      Site public : la liste des articles publiés
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="captures/05-site-brouillon-introuvable.png"><img src="captures/05-site-brouillon-introuvable.png" width="400" alt="Site public : l'adresse d'un brouillon affiche « Article introuvable »"></a>
+      <br>
+      Site public : un brouillon reste invisible, même avec son adresse
+    </td>
+    <td align="center" valign="top" width="50%">
+      <a href="captures/06-api-json.png"><img src="captures/06-api-json.png" width="400" alt="API REST : début de la réponse JSON de /api/articles, avec le titre, le résumé et l'image d'un article publié"></a>
+      <br>
+      API REST : sans connexion, seuls les articles publiés sont renvoyés en JSON
+    </td>
+  </tr>
+</table>
+
+L'image de la salle de production est générée par IA et l'entreprise « Exemple Médical » est fictive.
+
 ## Versions
 
 Ce projet utilise Payload 3.90.2, la dernière version compatible avec Node.js 20.17.
